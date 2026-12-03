@@ -410,5 +410,60 @@
     "annual": true,
     "source": "https://drive.google.com/file/d/1GoZAtSmUiTh298zv25b3RHGP9ttBALPe/view",
     "typicalTiming": "конкурс проводиться восени (29.09–27.11.2026); перевіряти у вересні 2027 на сайтах КНУ ім. Т. Шевченка (ННІМВ) і Президентського фонду Леоніда Кучми «Україна»"
+  },
+  {
+    "title": "Telders International Law Moot Court Competition 2027 (Лейден / Гаага)",
+    "organizer": "Університет Лейдена (Grotius Centre)",
+    "lastDeadline": "2026-11-30",
+    "removed": "2026-12-03",
+    "annual": true,
+    "source": "https://www.universiteitleiden.nl/teldersmcc/competition/team-information",
+    "typicalTiming": "щороку; реєстрація команд до кінця листопада; платна; перевірити оголошення у вересні 2027"
+  },
+  {
+    "title": "18-та міжуніверситетська конференція аспірантів Cornell Law School (потік Public International Law)",
+    "organizer": "Cornell Law School (Ітака, США), Juris Scientiae Doctoris Association",
+    "lastDeadline": "2026-12-01",
+    "removed": "2026-12-03",
+    "annual": true,
+    "source": "https://community.lawschool.cornell.edu/inter-university-graduate-student-conference/call-for-papers",
+    "typicalTiming": "щороку; абстракти до 1 грудня, конференція в березні; перевірити у вересні–листопаді 2027"
+  },
+  {
+    "title": "World Leaders Convention 2027 (Відень): конвент молодих лідерів, політики й дипломатії",
+    "organizer": "Organization for Global Policy & Dialogue (OGPD, США)",
+    "lastDeadline": "2026-11-29",
+    "removed": "2026-12-03",
+    "annual": true,
+    "source": "https://theogpd.org/wlc-2027/",
+    "typicalTiming": "щороку; заявки до кінця листопада, конвент у лютому; платний; перевірити восени 2027"
+  },
+  {
+    "title": "Дослідницьке стажування в Інституті Макса Планка з порівняльного публічного та міжнародного права (MPIL, Гайдельберг)",
+    "organizer": "Max Planck Institute for Comparative Public Law and International Law",
+    "lastDeadline": "2026-12-01",
+    "removed": "2026-12-03",
+    "annual": true,
+    "source": "https://jobs.mpil.de/jobposting/2a3e9174dcad757a004b2e8b0eaddd199ee0a423",
+    "typicalTiming": "щороку; подання до 1 грудня (за попередніми роками), стажування травень–жовтень; перевірити в листопаді 2027"
+  },
+  {
+    "title": "ХІІІ Всеукраїнська науково-практична конференція «Сучасні проблеми гуманітаристики: світоглядні і правові підходи, комунікативні та педагогічні стратегії»",
+    "organizer": "Рівненський інститут Київського університету права НАН України, Київський університет права НАН України, Інститут держави і права імені В. М. Корецького НАН України, Національний університет водного господарства та природокористування",
+    "lastDeadline": "2026-11-30",
+    "removed": "2026-12-03",
+    "annual": true,
+    "source": "https://ri.kup.edu.ua/khiii-vseukrainska-naukovo-praktychna-konferentsiia-suchasni-problemy-humanitarystyky/",
+    "typicalTiming": "щороку; тези до кінця листопада, конференція на початку грудня; перевірити восени 2027"
+  },
+  {
+    "title": "Всеукраїнський студентський конкурс «Європейське право прав людини – вдома» (КНУ, БФ «Право на захист», Вища школа адвокатури НААУ), III конкурс",
+    "organizer": "КНУ ім. Т. Шевченка, БФ «Право на захист», Вища школа адвокатури НААУ",
+    "lastDeadline": "2026-10-12",
+    "removed": "2026-12-03",
+    "annual": true,
+    "source": "https://www.hsa.org.ua/blog/zaprosujemo-do-ucasti-u-iii-vseukrayinskomu-studentskomu-konkursi-jevropeiske-pravo-prav-liudini-vdoma",
+    "typicalTiming": "щороку восени: реєстрація команд до середини жовтня, усні раунди наприкінці жовтня в Києві; витрати на проїзд, проживання й харчування відібраних команд покриваються, внесок не згадано; перевірити у вересні 2027",
+    "lastChecked": "2026-12-03"
   }
 ]
