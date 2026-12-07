@@ -84,7 +84,8 @@
     "removed": "2026-11-17",
     "annual": true,
     "source": "https://helgapedersenmoot.elsa.org/",
-    "typicalTiming": "щороку: реєстрація команд вересень–середина жовтня, регіональні тури лютий–березень, фінал у Страсбурзі на початку червня; 15-те (ювілейне) видання 2026/27 — статус реєстрації не перевірено, дивитись одразу"
+    "typicalTiming": "щороку: реєстрація команд вересень–середина жовтня, регіональні тури лютий–березень, фінал у Страсбурзі на початку червня; 15-те (ювілейне) видання 2026/27 — статус реєстрації не перевірено, дивитись одразу",
+    "lastChecked": "2026-12-07"
   },
   {
     "title": "John H. Jackson Moot Court Competition (право СОТ, ELSA), 24-те видання",
@@ -101,7 +102,8 @@
     "lastDeadline": "2026-03-31",
     "removed": "2026-11-17",
     "annual": true,
-    "typicalTiming": "щороку: реєстрація факультетів січень–березень, фінал у Женеві у липні; відкритий для університетів усього світу"
+    "typicalTiming": "щороку: реєстрація факультетів січень–березень, фінал у Женеві у липні; відкритий для університетів усього світу; 19-те видання 2027: онлайн-раунди 17–28.05.2027, фінал у Женеві 19–23.07.2027, дедлайн реєстрації на сторінці не вказано",
+    "lastChecked": "2026-12-07"
   },
   {
     "title": "IAMOOT (Inter-American Arbitration Moot), 2027",
@@ -465,5 +467,14 @@
     "source": "https://www.hsa.org.ua/blog/zaprosujemo-do-ucasti-u-iii-vseukrayinskomu-studentskomu-konkursi-jevropeiske-pravo-prav-liudini-vdoma",
     "typicalTiming": "щороку восени: реєстрація команд до середини жовтня, усні раунди наприкінці жовтня в Києві; витрати на проїзд, проживання й харчування відібраних команд покриваються, внесок не згадано; перевірити у вересні 2027",
     "lastChecked": "2026-12-03"
+  },
+  {
+    "title": "13th Annual Junior Scholars Conference (Michigan Law School, США)",
+    "organizer": "Center for International and Comparative Law, University of Michigan Law School",
+    "lastDeadline": "2026-12-05",
+    "removed": "2026-12-07",
+    "annual": true,
+    "source": "https://voelkerrechtsblog.org/calls-for-papers/13th-annual-junior-scholars-conference/",
+    "typicalTiming": "щороку; заклик восени, дедлайн на початку грудня; перевірити у вересні 2027 на voelkerrechtsblog.org"
   }
 ]
