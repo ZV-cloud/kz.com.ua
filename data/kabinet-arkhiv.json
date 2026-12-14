@@ -85,7 +85,7 @@
     "annual": true,
     "source": "https://helgapedersenmoot.elsa.org/",
     "typicalTiming": "щороку: реєстрація команд вересень–середина жовтня, регіональні тури лютий–березень, фінал у Страсбурзі на початку червня; 15-те (ювілейне) видання 2026/27 — статус реєстрації не перевірено, дивитись одразу",
-    "lastChecked": "2026-12-07"
+    "lastChecked": "2026-12-14"
   },
   {
     "title": "John H. Jackson Moot Court Competition (право СОТ, ELSA), 24-те видання",
@@ -104,7 +104,7 @@
     "removed": "2026-11-17",
     "annual": true,
     "typicalTiming": "щороку: реєстрація факультетів січень–березень, фінал у Женеві у липні; відкритий для університетів усього світу; 19-те видання 2027: онлайн-раунди 17–28.05.2027, фінал у Женеві 19–23.07.2027, дедлайн реєстрації на сторінці не вказано",
-    "lastChecked": "2026-12-07"
+    "lastChecked": "2026-12-14"
   },
   {
     "title": "IAMOOT (Inter-American Arbitration Moot), 2027",
@@ -497,5 +497,23 @@
     "annual": true,
     "source": "https://www.kas.de/uk/kas-international/detail/-/content/stipendia-sur-place-2026-2027",
     "typicalTiming": "щороку: оголошення навесні–влітку, подання до середини серпня (2026/27: до 10.08.2026); магістратура й аспірантура, зокрема право й міжнародні відносини; 180 євро на місяць 11 місяців; про внесок за подання не згадано; перевірити з червня 2027"
+  },
+  {
+    "title": "SPLITLAW: міжнародна конференція докторантів і постдоків (Університет Спліта, Хорватія)",
+    "organizer": "Юридичний факультет Університету Спліта (Хорватія)",
+    "lastDeadline": "2026-12-09",
+    "removed": "2026-12-14",
+    "annual": true,
+    "source": "https://doctorat.ase.ro/faculty-of-law-university-of-split-call-for-abstracts-international-doctoral-and-postdoctoral-conference-in-the-law-and-law-related-fields-splitlaw-2027/",
+    "typicalTiming": "щороку; 4-та конференція 2027 (13–14.05.2027), заклик на абстракти восени; платна (у 2025 150 євро); перевірити заклик на 2028 у вересні–жовтні 2027"
+  },
+  {
+    "title": "DAAD «Future Ukraine»: дослідницькі гранти для магістрантів, аспірантів і науковців у Німеччині",
+    "organizer": "Німецька служба академічних обмінів (DAAD)",
+    "lastDeadline": "2026-12-10",
+    "removed": "2026-12-14",
+    "annual": true,
+    "source": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57650857",
+    "typicalTiming": "набір восени (подання до 10.12.2026 для старту у 2027); регулярність наступних наборів не підтверджена, перевірити в листопаді 2027 у базі стипендій DAAD"
   }
 ]
