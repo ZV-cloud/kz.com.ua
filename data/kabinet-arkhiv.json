@@ -515,5 +515,14 @@
     "annual": true,
     "source": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57650857",
     "typicalTiming": "набір восени (подання до 10.12.2026 для старту у 2027); регулярність наступних наборів не підтверджена, перевірити в листопаді 2027 у базі стипендій DAAD"
+  },
+  {
+    "title": "2027 Law and Development Conference: «Twenty Years of Law and Development Review» (Сідней)",
+    "organizer": "Law and Development Institute та University of Sydney Law School",
+    "lastDeadline": "2026-12-15",
+    "removed": "2026-12-17",
+    "annual": true,
+    "source": "https://www.sydney.edu.au/content/dam/corporate/documents/sydney-law-school/research/centres-institutes/law-and-development-conference-call-for-papers.pdf",
+    "typicalTiming": "щороку; заклик на тези восени, дедлайн у середині грудня, конференція влітку; перевірити заклик наступної редакції восени 2027 на сайті Sydney Law School"
   }
 ]
